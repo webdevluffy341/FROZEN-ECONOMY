@@ -119,4 +119,4 @@ async def leaderboard(ctx):
     await ctx.send(msg)
 
 # Run bot
-bot.run("")
+bot.run("MTQ5OTAwNzkxMzc1NzUxMTczMQ.GrHseJ.vvPwAJwd-R49lG7DwyqietDabaWvrzF1e3T1TA")
